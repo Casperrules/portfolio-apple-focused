@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adarsh Dubey | Frontend Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --apple-black: #1d1d1f;
+        --apple-gray: #86868b;
+        --apple-bg: #f5f5f7;
+        --apple-blue: #0071e3;
+        --glass: rgba(255, 255, 255, 0.7);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+
+      body {
+        background-color: var(--apple-bg);
+        color: var(--apple-black);
+        line-height: 1.5;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* Navigation */
+      nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        height: 48px;
+        background: var(--glass);
+        backdrop-filter: blur(20px);
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+      }
+
+      nav a {
+        color: var(--apple-black);
+        text-decoration: none;
+        font-size: 12px;
+        margin: 0 20px;
+        opacity: 0.8;
+        transition: opacity 0.3s;
+      }
+
+      nav a:hover {
+        opacity: 1;
+      }
+
+      /* Hero Section */
+      .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .hero h1 {
+        font-size: 56px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        margin-bottom: 10px;
+      }
+
+      .hero p {
+        font-size: 24px;
+        color: var(--apple-gray);
+        max-width: 600px;
+      }
+
+      /* Experience Section */
+      .section {
+        padding: 100px 20px;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      .section-title {
+        font-size: 40px;
+        margin-bottom: 50px;
+        text-align: center;
+      }
+
+      .card {
+        background: #fff;
+        border-radius: 18px;
+        padding: 40px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+        transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .card:hover {
+        transform: scale(1.02);
+      }
+
+      .job-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 20px;
+      }
+
+      .company {
+        font-size: 24px;
+        font-weight: 600;
+      }
+      .role {
+        color: var(--apple-blue);
+        font-weight: 400;
+      }
+      .date {
+        color: var(--apple-gray);
+        font-size: 14px;
+      }
+
+      .tag-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 20px;
+      }
+
+      .tag {
+        background: var(--apple-bg);
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 500;
+      }
+
+      /* Projects */
+      .project-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+
+      .project-card {
+        background: var(--apple-black);
+        color: #fff;
+        border-radius: 18px;
+        padding: 40px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .project-card h3 {
+        font-size: 28px;
+        margin-bottom: 15px;
+      }
+      .project-card p {
+        color: #a1a1a6;
+        margin-bottom: 20px;
+      }
+      .project-link {
+        color: #fff;
+        text-decoration: none;
+        border-bottom: 1px solid #fff;
+        font-size: 14px;
+      }
+
+      /* Scroll Animation */
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.8s ease-out;
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      footer {
+        padding: 60px 20px;
+        text-align: center;
+        color: var(--apple-gray);
+        font-size: 12px;
+      }
+
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 38px;
+        }
+        .project-grid {
+          grid-template-columns: 1fr;
+        }
+        .job-header {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="mailto:adarsh.dubey64@gmail.com">Contact</a>
+    </nav>
+
+    <section class="hero">
+      <h1 class="reveal">Adarsh Dubey</h1>
+      <p class="reveal">
+        Building the next generation of web interfaces with precision and
+        purpose.
+      </p>
+    </section>
+
+    <section id="experience" class="section">
+      <h2 class="section-title reveal">Professional Path</h2>
+
+      <div class="card reveal">
+        <div class="job-header">
+          <div>
+            <div class="company">Microsoft </div>
+            <div class="role">Full Stack SDE-2</div>
+          </div>
+          <div class="date">Feb 2025 - Present</div>
+        </div>
+        <ul>
+          <li>
+            Integrated AI-driven development workflows and custom MCP servers to
+            accelerate UI context delivery for LLMs.
+          </li>
+          <li>
+            Architected high-performance adapter layers for data streams to
+            unify error handling.
+          </li>
+          <li>
+            Developed AI agent for automated refactoring in React/TypeScript
+            environments.
+          </li>
+        </ul>
+        <div class="tag-container">
+          <span class="tag">React</span><span class="tag">TypeScript</span
+          ><span class="tag">ASP.NET</span
+          ><span class="tag">AI Integration</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="job-header">
+          <div>
+            <div class="company">Infineon </div>
+            <div class="role">Frontend Engineer</div>
+          </div>
+          <div class="date">Oct 2022 - Feb 2025</div>
+        </div>
+        <ul>
+          <li>
+            Migrated legacy applications to Vue, React, and Angular, optimizing
+            for performance and code quality.
+          </li>
+          <li>
+            Transformed complex requirements into high-fidelity user
+            experiences.
+          </li>
+        </ul>
+        <div class="tag-container">
+          <span class="tag">Vue.js</span><span class="tag">Angular</span
+          ><span class="tag">React</span
+          ><span class="tag">System Migration</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="job-header">
+          <div>
+            <div class="company">Zevi</div>
+            <div class="role">Software Engineer</div>
+          </div>
+          <div class="date">Mar 2022 - Sep 2022</div>
+        </div>
+        <ul>
+          <li>
+            Reduced script sizes by 94% through surgical optimization and
+            debouncing techniques.
+          </li>
+          <li>
+            Engineered high-performance dashboards for real-time data
+            representation in React.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-title reveal">Innovation</h2>
+      <div class="project-grid">
+        <div class="project-card reveal">
+          <h3>Vectis AI Search</h3>
+          <p>
+            A multi-tenant search engine achieving sub-50ms query latency using
+            Rust and Actix-web.
+          </p>
+          <p>
+            Hybrid Search: BM25 + Semantic Vector search for 40% better
+            relevance.
+          </p>
+          <a
+            href="https://vectis-webpage.vercel.app/"
+            class="project-link"
+            target="_blank"
+            >View Project →</a
+          >
+        </div>
+        <div class="project-card reveal" style="background: var(--apple-blue)">
+          <h3>High Availability Automation</h3>
+          <p>
+            Automated SAP application clustering on Suse Linux via Ansible,
+            ensuring mission-critical reliability.
+          </p>
+          <span
+            class="tag"
+            style="background: rgba(255, 255, 255, 0.2); color: white"
+            >Infrastructure</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="section-title reveal">Toolkit</h2>
+      <div
+        class="tag-container reveal"
+        style="justify-content: center; max-width: 700px; margin: 0 auto"
+      >
+        <span class="tag">TypeScript</span
+        ><span class="tag">JavaScript (ES6+)</span
+        ><span class="tag">React</span> <span class="tag">Vue</span
+        ><span class="tag">AngularJS</span><span class="tag">C#</span
+        ><span class="tag">Node.js</span> <span class="tag">JAX</span
+        ><span class="tag">Rust</span><span class="tag">Azure</span
+        ><span class="tag">AWS</span> <span class="tag">Docker</span
+        ><span class="tag">WCAG Compliance</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>Built with precision by Adarsh Dubey.</p>
+      <p>SDE - 2 Microsoft | Bangalore India</p>
+    </footer>
+
+    <script>
+      // Reveal on scroll logic
+      function reveal() {
+        var reveals = document.querySelectorAll(".reveal");
+        for (var i = 0; i < reveals.length; i++) {
+          var windowHeight = window.innerHeight;
+          var elementTop = reveals[i].getBoundingClientRect().top;
+          var elementVisible = 150;
+          if (elementTop < windowHeight - elementVisible) {
+            reveals[i].classList.add("active");
+          }
+        }
+      }
+
+      window.addEventListener("scroll", reveal);
+      // Initial check
+      reveal();
+
+      // Smooth scroll
+      document.querySelectorAll("nav a").forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          if (this.getAttribute("href").startsWith("#")) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute("href")).scrollIntoView({
+              behavior: "smooth",
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
